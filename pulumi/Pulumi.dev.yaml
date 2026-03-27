@@ -1,0 +1,7 @@
+environment:
+  - cloud-access/aws-oidc
+config:
+  aws:region: us-east-1
+  lotctl-tf-neo-migration:dbPassword:
+    secure: AAABAPuwe8lvg0eYxtWTwtHEIAy7EcIrS94sA/VzRw4OnesqWqpIbvw/cQpv
+  aws:defaultTags: '{"tags":{"Environment":"dev","ManagedBy":"terraform","Project":"neo-migration-demo"}}'
